@@ -1,0 +1,26 @@
+name: CamaraUSB
+options:
+  bundleIdPrefix: com.mev
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  CamaraUSB:
+    type: application
+    platform: iOS
+    sources:
+      - CamaraUSB
+    info:
+      path: CamaraUSB/Info.plist
+      properties:
+        CFBundleDisplayName: Camara USB
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSCameraUsageDescription: Se usa la camara para enviar video a tu PC.
+        NSLocalNetworkUsageDescription: Permite que tu PC se conecte a esta app para recibir el video.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mev.camarausb
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
